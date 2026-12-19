@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Gokiz.Core/Gokiz.Core.csproj" />
+  <Project Path="Gokiz.Desktop/Gokiz.Desktop.csproj" Id="b9b0d972-d1fb-4e1f-b6ab-8f739ed7383c" />
+  <Project Path="Gokiz.Tests/Gokiz.Tests.csproj" Id="5e5ed091-623c-42f3-9f5d-4bc43ee7042c" />
+</Solution>
